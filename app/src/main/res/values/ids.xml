@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="cartItemName" type="id" />
+    <item name="cartItemPrice" type="id" />
+    <item name="quantityText" type="id" />
+    <item name="cartItemTotal" type="id" />
+    <item name="decreaseButton" type="id" />
+    <item name="increaseButton" type="id" />
+    <item name="cartRecyclerView" type="id" />
+    <item name="emptyCartView" type="id" />
+    <item name="cartSummary" type="id" />
+    <item name="subtotalText" type="id" />
+    <item name="taxText" type="id" />
+    <item name="totalText" type="id" />
+    <item name="continueShoppingButton" type="id" />
+    <item name="checkoutButton" type="id" />
+    <item name="browseMenuButton" type="id" />
+    <item name="nameInput" type="id" />
+    <item name="phoneInput" type="id" />
+    <item name="pickupTimeGroup" type="id" />
+    <item name="instructionsInput" type="id" />
+    <item name="orderSummaryText" type="id" />
+    <item name="orderTotalText" type="id" />
+    <item name="placeOrderButton" type="id" />
+    <item name="itemImage" type="id" />
+</resources>
